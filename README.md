@@ -124,6 +124,13 @@ CI 固定目标宿主版本，覆盖 Linux/macOS、原版与带回执补丁的 g
 
 打包使用源码白名单，排除凭据、状态、测试和缓存。
 
+## 交流与联系
+
+QQ 群：
+
+- **Harness 交流**：`1032295728`
+- **Octop 交流 & 反馈**：`967323892`
+
 ## 许可证
 
 Apache-2.0。见 `LICENSE`、`NOTICE` 和[来源记录](docs/PROVENANCE.md)。WebSocket 传输改编自 Mininglamp-OSS/openclaw-channel-octo，不内置第三方依赖。

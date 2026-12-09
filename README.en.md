@@ -122,6 +122,13 @@ The CI workflow pins the tested host versions, runs on Linux and macOS, exercise
 
 The package builder uses an explicit source allowlist and excludes credentials, state, tests, and caches.
 
+## Community & Contact
+
+QQ Groups:
+
+- **Harness Discussion**: `1032295728`
+- **Octop Discussion & Feedback**: `967323892`
+
 ## License
 
 Apache-2.0. See `LICENSE`, `NOTICE`, and [provenance](docs/PROVENANCE.md). The WebSocket transport is adapted from Mininglamp-OSS/openclaw-channel-octo. Third-party dependencies are not vendored.
